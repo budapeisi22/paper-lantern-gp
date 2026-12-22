@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Paper Lantern Grand Prix — a festival kart racer</title>
+<meta name="description" content="Eight karts, three laps, drift boosts, item boxes and one very smug cat. A complete kart racer in static files.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #0b1026; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #game { display: block; touch-action: none; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Paper Lantern Grand Prix game canvas"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
